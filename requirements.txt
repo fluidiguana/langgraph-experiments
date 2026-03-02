@@ -1,0 +1,21 @@
+# =============================================================
+# Dependencies for LangChain Agent Experiment
+# =============================================================
+# Install with: pip install -r requirements.txt
+# =============================================================
+
+# --- Core: LangChain framework ---
+langchain>=0.3,<0.4           # The orchestration layer — chains, prompts, tools
+langchain-anthropic>=0.3,<0.4 # Anthropic integration (Claude Haiku — cheap and fast)
+
+# --- Agent Graphs: LangGraph ---
+langgraph>=0.2,<0.3           # Explicit state machines for agent control flow
+
+# --- Observability: LangSmith ---
+langsmith>=0.2,<0.3           # Tracing, datasets, evaluation
+
+# --- Environment ---
+python-dotenv>=1.0,<2.0       # Load .env files so we don't hardcode secrets
+
+# --- Testing ---
+pytest>=8.0,<9.0              # Test runner
